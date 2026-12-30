@@ -1,0 +1,30 @@
+{
+  "runtime": {
+    "version": "b13793",
+    "base_url": "https://github.com/ggml-org/llama.cpp/releases/download/b13793/",
+    "platforms": {
+      "win32-x64": { "file": "llama-b13793-bin-win-vulkan-x64.zip", "sha256": "28b10b5de1dda70fd482254c165fc43b081ff696482aab792651de31e6ef547d" },
+      "win32-arm64": { "file": "llama-b13793-bin-win-vulkan-arm64.zip", "sha256": "bdcdd385dda1b4df0dfe1e91c4e22531c3af086d52fdb1f2c830228bcba9c989" },
+      "linux-x64": { "file": "llama-b13793-bin-ubuntu-vulkan-x64.tar.gz", "sha256": "e6694aa8a60d19d29cb3efc112952f30d38cfb758dd1d55ac5fa32063d414897" },
+      "linux-arm64": { "file": "llama-b13793-bin-ubuntu-vulkan-arm64.tar.gz", "sha256": "a5097bb4f808a14d33d4d760b25953375c2e5816770e46507bf2b956bc3c434c" },
+      "darwin-arm64": { "file": "llama-b13793-bin-macos-arm64.tar.gz", "sha256": "626cdbf592652394573cd67b3d4ce501b513294fe6931e32970fb4c0430835aa" }
+    }
+  },
+  "default_model": "qwen3.5-4b",
+  "models": {
+    "qwen3.5-4b": {
+      "description": "3.4 GB download",
+      "license": "Apache-2.0",
+      "base_url": "https://huggingface.co/unsloth/Qwen3.5-4B-GGUF/resolve/e87f176479d0855a907a41277aca2f8ee7a09523/",
+      "vision": { "file": "mmproj-F16.gguf", "sha256": "cd88edcf8d031894960bb0c9c5b9b7e1fea6ebee02b9f7ce925a00d12891f864" },
+      "weights": { "file": "Qwen3.5-4B-Q4_K_M.gguf", "sha256": "00fe7986ff5f6b463e62455821146049db6f9313603938a70800d1fb69ef11a4" }
+    },
+    "qwen3.5-9b": {
+      "description": "6.6 GB download, needs about 12 GB of free memory",
+      "license": "Apache-2.0",
+      "base_url": "https://huggingface.co/unsloth/Qwen3.5-9B-GGUF/resolve/3885219b6810b007914f3a7950a8d1b469d598a5/",
+      "vision": { "file": "mmproj-F16.gguf", "sha256": "f70dc3509053962b0d0d3ee8a7eacebf5d60aa560cad78254ae8698516ae029f" },
+      "weights": { "file": "Qwen3.5-9B-Q4_K_M.gguf", "sha256": "03b74727a860a56338e042c4420bb3f04b2fec5734175f4cb9fa853daf52b7e8" }
+    }
+  }
+}
